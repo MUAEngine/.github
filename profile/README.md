@@ -58,14 +58,21 @@ project can fill, and those are what this aims at.
 
 ## Where it is going
 
-| Release | Milestone |
-|---------|-----------|
-| `2026.12` | Foundation — documentation and structure ✅ |
-| `2027.01` | Spin the wheel — core ECS and job system, measured |
-| `2027.03` | First triangle — Vulkan, frame graph, debug UI |
-| `2027.06` | Compute and assets — CUDA plus portable, asset pipeline |
-| `2027.09` | Cross-platform — Windows, macOS, extension SDK |
-| `2027.12` | Usable — PBR renderer, editor tooling, a small finished game |
+| Release | Milestone | State |
+|---------|-----------|-------|
+| `2026.12` | Foundation — documentation and structure | ✅ shipped |
+| `2027.01` | Spin the wheel — core ECS and job system, measured | mostly done; command buffers and the work-stealing scheduler still open |
+| `2027.03` | First triangle — Vulkan, frame graph, debug UI | arrived early; **no swapchain**, no profiler |
+| `2027.06` | Compute and assets — CUDA plus portable, asset pipeline | compute done, parity-checked; **asset system barely started** |
+| `2027.09` | Cross-platform — Windows, macOS, extension SDK | SDK done; Metal and D3D12 are stubs, blocked on hardware |
+| `2027.12` | Usable — PBR renderer, editor tooling, a small finished game | not started |
+
+**Today, measured rather than estimated:** 592 tests passing with none ignored,
+six samples that each verify their own output, and four working graphics
+backends — `null`, a software rasterizer, OpenGL 4.3 and Vulkan, the last two
+validated pixel-for-pixel against the rasterizer. The full picture, including
+what is missing, is in the
+[roadmap](https://github.com/MUAEngine/docs/blob/main/analysis/08-roadmap.md).
 
 Releases are [date-based](https://github.com/MUAEngine/docs/blob/main/process/versioning.md)
 and ship on the calendar. Scope moves; the date does not.
