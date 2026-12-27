@@ -45,11 +45,14 @@ project can fill, and those are what this aims at.
 |---|---|
 | [**docs**](https://github.com/MUAEngine/docs) | Architecture, decisions, standards, process — **read this first** |
 | [**study**](https://github.com/MUAEngine/study) | Teardowns of existing engines, with citations |
-| [**core**](https://github.com/MUAEngine/core) | ECS, job system, frame graph, assets, math, memory · Rust |
+| [**core**](https://github.com/MUAEngine/core) | ECS, job system, frame graph, procedural generation, math, memory · Rust |
 | [**native**](https://github.com/MUAEngine/native) | Platform shims, CUDA kernels, the C ABI · C / C++ / CUDA |
 | [**render**](https://github.com/MUAEngine/render) | RHI abstraction and GPU backends · Rust |
 | [**gui**](https://github.com/MUAEngine/gui) | Immediate-mode UI and the editor · Rust |
 | [**extensions**](https://github.com/MUAEngine/extensions) | Extension SDK and plugins |
+| [**physics**](https://github.com/MUAEngine/physics) | Collision and rigid bodies, opt-in · Rust |
+| [**audio**](https://github.com/MUAEngine/audio) | Real-time-safe mixer and spatialization · Rust |
+| [**assets**](https://github.com/MUAEngine/assets) | Mesh import — Wavefront OBJ and MTL · Rust |
 | [**samples**](https://github.com/MUAEngine/samples) | Demos and benchmarks |
 | [**build**](https://github.com/MUAEngine/build) | Make orchestration, CMake toolchains, local CI |
 
