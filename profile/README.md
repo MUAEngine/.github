@@ -15,7 +15,7 @@ version `2026.12.0`
 
 ## Status: it runs. Early, but it runs.
 
-A fortnight in: **990 tests passing**, eight samples that draw on screen, a
+A fortnight in: **1,030 tests passing**, eight samples that draw on screen, a
 scene editor with a 3D viewport, four graphics backends, rigid-body physics and
 an audio mixer. The architecture, decision records and standards came first and
 are still the thing to read first — but the runtime is no longer a promise.
@@ -84,8 +84,8 @@ decisions live in `docs` as ADRs, not in code.
 | Assets | OBJ, glTF and GLB, with textures, through a sandboxed VFS |
 | Physics | Rigid bodies, linear and angular, with friction and a fixed step |
 | Audio | A mixer with spatialization, on a real device |
-| Editor | Outliner, inspector, perspective viewport, undo, model loading |
-| Tests | **990 passing, 0 failing, 0 ignored**, across twelve code repositories |
+| Editor | Outliner, inspector, perspective viewport, undo, model loading, click-to-pick, a translate gizmo |
+| Tests | **1,030 passing, 0 failing, 0 ignored**, across twelve code repositories |
 
 The CPU rasterizer is not a fallback — it is the **oracle**. GL and Vulkan are
 checked against it pixel by pixel, which is how a backend bug gets found by a
