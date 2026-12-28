@@ -15,7 +15,7 @@ version `2026.12.0`
 
 ## Status: it runs. Early, but it runs.
 
-A fortnight in: **1,030 tests passing**, eight samples that draw on screen, a
+A fortnight in: **1,114 tests passing**, eight samples that draw on screen, a
 scene editor with a 3D viewport, four graphics backends, rigid-body physics and
 an audio mixer. The architecture, decision records and standards came first and
 are still the thing to read first — but the runtime is no longer a promise.
@@ -81,11 +81,12 @@ decisions live in `docs` as ADRs, not in code.
 |---|---|
 | Samples | `spin`, `triangle`, `terrain`, `window`, `obj_viewer`, `gltf_viewer`, `sprites`, `articulated` |
 | Graphics backends | `null`, `cpu`, `gl` on screen · `vulkan` renders offscreen, no swapchain yet · `metal` and `d3d12` are stubs that say so |
-| Assets | OBJ, glTF and GLB, with textures, through a sandboxed VFS |
+| Assets | OBJ, glTF and GLB with textures and animations, WAV audio, all through a sandboxed VFS |
 | Physics | Rigid bodies, linear and angular, with friction and a fixed step |
-| Audio | A mixer with spatialization, on a real device |
+| Effects | A material system with per-material batching, and particle emitters |
+| Audio | A mixer with spatialization, on a real device, fed from WAV files |
 | Editor | Outliner, inspector, perspective viewport, undo, model loading, click-to-pick, a translate gizmo |
-| Tests | **1,030 passing, 0 failing, 0 ignored**, across twelve code repositories |
+| Tests | **1,114 passing, 0 failing, 0 ignored**, across twelve code repositories |
 
 The CPU rasterizer is not a fallback — it is the **oracle**. GL and Vulkan are
 checked against it pixel by pixel, which is how a backend bug gets found by a
